@@ -1,6 +1,6 @@
 """Build site/ from web/, the script and the agent prompt.
 
-Run after any change: python3 build.py. The Docker image runs it too.
+Run after any change: python3 build.py. The kitshn deploy runs it too (kitshn.recipe.ts).
 """
 
 import html

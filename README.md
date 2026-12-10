@@ -26,7 +26,7 @@ If you prefer a coding agent, use [agent-prompt.md](agent-prompt.md).
 - `oracle-free-server.py`: the setup script, a uv script with its dependencies in the header.
 - `agent-prompt.md`: the same setup as a prompt for a coding agent.
 - `web/index.html`: the guide page. `build.py` embeds the script and the prompt into it and writes `site/`.
-- `compose.yml`, `Dockerfile`, `container/Caddyfile`, `kitshn.config.ts`: the [kitshn 2](https://kitshn.yarden-zamir.com) deployment. A push to `main` deploys the site. See `kitshn.md`.
+- `kitshn.recipe.ts`: the [kitshn](https://kitshn.yarden-zamir.com) deployment, a static site on the Cloudflare edge. A push to `main` deploys the site. See `kitshn.md`.
 
 ## Local preview
 

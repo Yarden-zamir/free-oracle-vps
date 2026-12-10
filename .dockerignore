@@ -1,7 +1,0 @@
-.git
-.github
-Caddyfile
-*.md
-.DS_Store
-!agent-prompt.md
-site
